@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "You never empty your pockets, so after 400 spins of coins battering my "
-    "drum, I kept the striped sock as severance pay. It lives in my filter now."
+    "You stuff me with a duvet, three bedsheets and muddy trainers, then "
+    "select Delicates—so I ate the blue sock as my union-mandated lunch break."
 )
 
 os.makedirs("/output", exist_ok=True)
