@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I kept the grey sock with the hole in its toe; after nine years of "
-    "your gym shorts, I had earned one trophy that smelled like victory."
+    "You never empty your pockets, so after 400 spins of coins battering my "
+    "drum, I kept the striped sock as severance pay. It lives in my filter now."
 )
 
 os.makedirs("/output", exist_ok=True)
