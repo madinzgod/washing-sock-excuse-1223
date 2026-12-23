@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Per my final rinse, your red running sock is now lint-filter manager, "
-    "supervising the hairpins and coins you swore you had emptied out."
+    "I have your left argyle sock behind my filter. My demands: empty your "
+    "pockets, halve the load, and stop calling Heavy Duty a quick wash."
 )
 
 os.makedirs("/output", exist_ok=True)
