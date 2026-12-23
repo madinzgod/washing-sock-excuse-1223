@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "You stuff me with a duvet, three bedsheets and muddy trainers, then "
-    "select Delicates—so I ate the blue sock as my union-mandated lunch break."
+    "Per my final rinse, your red running sock is now lint-filter manager, "
+    "supervising the hairpins and coins you swore you had emptied out."
 )
 
 os.makedirs("/output", exist_ok=True)
